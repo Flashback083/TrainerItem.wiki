@@ -1,13 +1,12 @@
-> Command : /unbreed <slot>
-
-> Permission node : unbreed.command.unbreed
-
-> Description : Toggle on/off for the pokemon you have in the slot specified.
-> N.B : You must need to be the OT of the pokemon to do this command, if you want to bypass OT check, add the permission : unbreed.command.admin
+> Command : /tiadd <reward|required>
+> Permission node : traineritem.command.tiadd
+> Description : Take the item you have in hand, then right click on NPCTrainer to add the item.
 ***
-> Command : /unbreed <slot> [player]
-
-> Permission node : unbreed.command.adminother
-
-> Description : Toggle on/off for the pokemon of the player you specified.
+> Command : /tiremove <reward|required>
+> Permission node : traineritem.command.tiaremove
+> Description : Remove the item on a NPCTrainer
+***
+> Command : /tiinfo
+> Permission node : traineritem.command.tiinfo
+> Description : Get the item reward and item required of an NPCTrainer
 ***
