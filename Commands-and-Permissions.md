@@ -10,3 +10,7 @@
 > Permission node : traineritem.command.tiinfo
 > Description : Get the item reward and item required of an NPCTrainer
 ***
+> Command : /tiaddl
+> Permission node : traineritem.command.tiaddl
+> Description : Set custom message when the player don't have the item to fight the NPC (with /tiadd required)
+***
