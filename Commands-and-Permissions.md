@@ -3,7 +3,7 @@
 > Description : Take the item you have in hand, then right click on NPCTrainer to add the item. <br/>
 ***
 > Command : /tiremove <reward|required> <br/>
-> Permission node : traineritem.command.tiaremove <br/>
+> Permission node : traineritem.command.tiremove <br/>
 > Description : Remove the item on a NPCTrainer <br/>
 ***
 > Command : /tiinfo <br/>
