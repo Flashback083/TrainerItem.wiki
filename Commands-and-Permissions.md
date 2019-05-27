@@ -1,16 +1,6 @@
-> Command : /tiadd <reward|required> <br/>
-> Permission node : traineritem.command.tiadd <br/>
-> Description : Take the item you have in hand, then right click on NPCTrainer to add the item. <br/>
-***
-> Command : /tiremove <reward|required> <br/>
-> Permission node : traineritem.command.tiremove <br/>
-> Description : Remove the item on a NPCTrainer <br/>
-***
-> Command : /tiinfo <br/>
-> Permission node : traineritem.command.tiinfo <br/>
-> Description : Get the item reward and item required of an NPCTrainer <br/>
-***
-> Command : /tiaddl <br/>
-> Permission node : traineritem.command.tiaddl <br/>
-> Description : Set custom message when the player don't have the item to fight the NPC (with /tiadd required) <br/>
-***
+| Commands | Permission Node | Description |
+| --------- | --------- | ----------- |
+| /tiadd <reward/required> | traineritem.command.tiadd | Take the item you have in hand, then right click on NPCTrainer to add the item |
+| tiremove <reward/required> | traineritem.command.tiremove | Remove the item on a NPCTrainer |
+| /tiinfo | traineritem.command.tiinfo | Get the item reward and item required of an NPCTrainer |
+| /tiaddl <string message> | traineritem.command.tiaddl | Set custom message when the player don't have the item to fight the NPC (with /tiadd required) |
